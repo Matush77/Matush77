@@ -2,7 +2,7 @@
 
 I build internal tools and automations that real people use every day.
 
-For 7+ years I've worked in credit and insolvency operations, where a wrong number has financial and legal consequences. Along the way I started automating my own team's work: scraping, document pipelines, desktop apps and browser tools for non-technical colleagues. Today I build with **Claude Code** and **Codex**. I write the spec, review and test the generated code, debug it and ship it. AI speeds up the typing. The design and the quality are my responsibility.
+For 7+ years I've worked in credit and insolvency operations, where a wrong number has financial and legal consequences. Along the way I started automating my own team's work: complaint letters, insolvency claims, replies to police requests. I build with **Claude Code** and **Codex**, and I write the spec, test and fix the code, and maintain the tools myself.
 
 📍 Ostrava, Czech Republic · open to remote work · 🇬🇧 English · 🇸🇰 Slovak · 🇨🇿 Czech (all C2)
 
@@ -21,18 +21,19 @@ For 7+ years I've worked in credit and insolvency operations, where a wrong numb
 - Self-scoring quizzes that run fully in the browser, a blog, SEO with JSON-LD, accessibility and performance work
 - CI runs site checks and booking tests on every push
 
-**Internal tools at work** (private, company data):
-- **Portal-to-document automation** (Python): scrapes a company portal and fills pre-made documents. Now the main daily tool of two colleagues, and makes document prep 1.5–2× faster
-- **Insolvency register (ISIR) pipeline** (Python): parses court documents, matches records by identifier and outputs checked tables. It raised my own output from ~7 to 30+ processed forms a day
-- One-click copy tools, Tkinter desktop helpers, bookmarklets, and bulk PDF/XLSX processing
+**Internal tools at work** (private repos, company data). Python desktop apps on locked-down Ubuntu work PCs, about 1,000 unit tests in total:
+- **Complaint letter generator** (GTK 3): reads client data from saved portal pages, picks one of about 20 legal letter templates and creates the PDF. Two colleagues use it as their main tool, and it makes letters 1.5–2× faster
+- **Insolvency claim automation**: combines a client-portal export with case data from the insolvency register (ISIR), calculates the claim, interest and fees, and fills the PDF claim form with attachments. It raised my own output from about 7 to 30+ claims a day
+- **Police request replies** (Tkinter): builds the client folder and response from the request PDF
+- **Insolvency helper**: documents for insolvency administrators, AML texts, a PEP list check and XLSX payment summaries
 
 ---
 
 ### 🧰 Tools I use
 
-`Python` · `pandas` · `openpyxl` · `JavaScript` · `HTML/CSS` · `Chrome Extensions (MV3)` · `REST APIs` · `LLM APIs` · `PHP` · `SQLite` · `SQL (basics)` · `Git` · `GitHub Actions` · `Salesforce / CRM / ticketing`
+`Python` · `GTK 3` · `Tkinter` · `openpyxl` · `lxml` · `BeautifulSoup` · `Pillow` · `unittest` · `JavaScript` · `HTML/CSS` · `Chrome Extensions (MV3)` · `PHP` · `SQLite` · `SQL (basics)` · `Git` · `GitHub Actions` · `Vitest` · `Playwright`
 
-AI-assisted engineering: **Claude Code**, **Codex**, LLM API integrations
+AI-assisted engineering: **Claude Code**, **Codex**
 
 ---
 
