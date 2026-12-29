@@ -29,12 +29,12 @@ For 7+ years I've worked in credit and insolvency operations, where a wrong numb
 
 ### 🖥️ Tech showcase
 
-**[Insolvency Claim Tool](https://github.com/Matush77/insolvency-claim-tool)**: prepares and checks a creditor's claim → [**▶ try it in your browser**](https://matush77.github.io/insolvency-claim-tool/)
+**[Insolvency Claim Tool](https://github.com/Matush77/insolvency-claim-tool)**: prepares and checks a creditor's claim
 - Compares two data sources and the contract, calculates the claim and watches the case folder for missing documents
 - Reads the finished PDF back and compares every value and attachment before the file gets its final name
 - Python, GTK 3, pypdf
 
-**[PCR Reply Tool](https://github.com/Matush77/pcr-reply-tool)**: turns a police request into a finished reply → [**▶ try it in your browser**](https://matush77.github.io/pcr-reply-tool/)
+**[PCR Reply Tool](https://github.com/Matush77/pcr-reply-tool)**: turns a police request into a finished reply
 - Reads the request PDF, fills the form and creates an editable letter
 - Refuses data that belong to a different person
 - Python, Tkinter
