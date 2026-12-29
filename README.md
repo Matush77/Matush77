@@ -27,6 +27,20 @@ For 7+ years I've worked in credit and insolvency operations, where a wrong numb
 - **Police request replies** (Tkinter): builds the client folder and response from the request PDF
 - **Insolvency helper**: documents for insolvency administrators, AML texts, a PEP list check and XLSX payment summaries
 
+### 🖥️ Tech showcase
+
+**[Insolvency Claim Tool](https://github.com/Matush77/insolvency-claim-tool)**: prepares and checks a creditor's claim → [**▶ try it in your browser**](https://matush77.github.io/insolvency-claim-tool/)
+- Compares two data sources and the contract, calculates the claim and watches the case folder for missing documents
+- Reads the finished PDF back and compares every value and attachment before the file gets its final name
+- Python, GTK 3, pypdf
+
+**[PCR Reply Tool](https://github.com/Matush77/pcr-reply-tool)**: turns a police request into a finished reply → [**▶ try it in your browser**](https://matush77.github.io/pcr-reply-tool/)
+- Reads the request PDF, fills the form and creates an editable letter
+- Refuses data that belong to a different person
+- Python, Tkinter
+
+Both are portfolio versions, adapted only to show my work: the company, rules and data are made up. Unit tests, window tests and CI run on every push.
+
 ---
 
 ### 🧰 Tools I use
